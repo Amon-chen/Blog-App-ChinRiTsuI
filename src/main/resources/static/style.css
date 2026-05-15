@@ -1,0 +1,59 @@
+@charset "UTF-8";
+body {
+    background-color: #f5f5f5;
+    font-family: Arial, sans-serif;
+}
+
+/* 中央卡片 */
+.container {
+    width: 400px;
+    margin: 100px auto;
+    background-color: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px lightgray;
+}
+
+/* 标题 */
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* 每个输入区域 */
+.form-group {
+    margin-bottom: 20px;
+}
+
+/* label */
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+/* 输入框 */
+input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+/* 按钮 */
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #4a90e2;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* 鼠标放上去 */
+button:hover {
+    background-color: #357abd;
+}
