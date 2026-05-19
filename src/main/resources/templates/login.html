@@ -2,34 +2,35 @@
 <html>
 
 <head>
+
     <meta charset="UTF-8">
     <title>Login</title>
-    <link rel="stylesheet" href="../static/style.css">
+
+   <link rel="stylesheet" href="/style.css">
+
 </head>
 
 <body>
 
-    <div class="container">
+    <h1>ログイン</h1>
 
-        <h1>ログイン</h1>
+    <form action="/login" method="post">
 
-        <form>
+        <label>メールアドレス</label>
+        <br>
+        <input type="text">
 
-            <div class="form-group">
-                <label>メールアドレス</label>
-                <input type="email">
-            </div>
+        <br><br>
 
-            <div class="form-group">
-                <label>パスワード</label>
-                <input type="password">
-            </div>
+        <label>パスワード</label>
+        <br>
+        <input type="password">
 
-            <button>ログイン</button>
+        <br><br>
 
-        </form>
+        <button type="submit">ログイン</button>
 
-    </div>
+    </form>
 
 </body>
 

@@ -4,33 +4,38 @@
 <head>
 	<meta charset="UTF-8">
 	<title>Register</title>
-	<link rel="stylesheet" href="../static/style.css">
+	<link rel="stylesheet" href="/style.css">
 </head>
 
 <body>
 
 	<h1>ユーザー登録</h1>
 
-	<form>
+	<form action="/register" method="post">
 
-		<div class="form-group">
-			<label>ユーザー名</label>
-			<input type="text">
-		</div>
+	    <label>ユーザー名</label>
+	    <br>
+	    <input type="text">
 
-		<div class="form-group">
-			<label>メールアドレス</label>
-			<input type="email">
-		</div>
+	    <br><br>
 
-		<div class="form-group">
-			<label>パスワード</label>
-			<input type="password">
-		</div>
+	    <label>メールアドレス</label>
+	    <br>
+	    <input type="text">
 
-		<button>登録</button>
+	    <br><br>
+
+	    <label>パスワード</label>
+	    <br>
+	    <input type="password">
+
+	    <br><br>
+
+	    <button type="submit">登録</button>
 
 	</form>
+
+		
 
 </body>
 
