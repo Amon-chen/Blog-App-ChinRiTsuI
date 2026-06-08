@@ -1,90 +1,80 @@
 <!DOCTYPE html>
-<html>
+
+<html xmlns:th="http://www.thymeleaf.org">
 
 <head>
 
-    <meta charset="UTF-8">
+```
+<meta charset="UTF-8">
 
-    <title>Blog List</title>
+<title>Blog List</title>
 
-   <link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/style.css">
+```
 
 </head>
 
 <body>
 
-    <div class="container">
+```
+<a href="/logout">
+    <button>
+        ログアウト
+    </button>
+</a>
 
-        <h1>ブログ一覧</h1>
+<div class="container">
 
-        <!-- 投稿按钮 -->
-        <div class="top-button">
+    <h1>ブログ一覧</h1>
 
+    <div class="top-button">
+
+        <a href="/blog/register">
             <button>
                 新規投稿
             </button>
+        </a>
 
-        </div>
+    </div>
 
-        <!-- ブログカード -->
-        <div class="blog-card">
+    <div class="blog-card"
+         th:each="blog : ${blogList}">
 
-            <h2>
-                Spring Bootについて
-            </h2>
+        <h2 th:text="${blog.blogTitle}">
+            タイトル
+        </h2>
 
-            <p class="category">
-                カテゴリ：IT
-            </p>
+        <p class="category">
+            カテゴリ：
+            <span th:text="${blog.categoryName}">
+                カテゴリ
+            </span>
+        </p>
 
-            <p>
-                Spring Bootを利用したブログシステムを作成中です。
-            </p>
+        <p th:text="${blog.article}">
+            記事内容
+        </p>
 
-            <div class="button-area">
+        <div class="button-area">
 
-                <button class="edit-btn">
-                    編集
-                </button>
+			<a th:href="@{/blog/edit(blogId=${blog.blogId})}">
+			    <button class="edit-btn">
+			        編集
+			    </button>
+			</a>
 
+           <a th:href="@{/blog/delete(blogId=${blog.blogId})}">
                 <button class="delete-btn">
                     削除
                 </button>
-
-            </div>
-
-        </div>
-
-        <!-- 2件目 -->
-        <div class="blog-card">
-
-            <h2>
-                GitHub学習
-            </h2>
-
-            <p class="category">
-                カテゴリ：開発
-            </p>
-
-            <p>
-                Git add / commit / push の流れを理解しました。
-            </p>
-
-            <div class="button-area">
-
-                <button class="edit-btn">
-                    編集
-                </button>
-
-                <button class="delete-btn">
-                    削除
-                </button>
-
-            </div>
+            </a>
 
         </div>
 
     </div>
+
+</div>
+```
 
 </body>
 

@@ -14,24 +14,25 @@
 
     <h1>ログイン</h1>
 
-    <form action="/login" method="post">
+	<form action="/login" method="post">
 
-        <label>メールアドレス</label>
-        <br>
-        <input type="text">
+	    <label>メールアドレス</label>
+	    <br>
+	    <input type="text" name="accountEmail">
 
-        <br><br>
+	    <br><br>
 
-        <label>パスワード</label>
-        <br>
-        <input type="password">
+	    <label>パスワード</label>
+	    <br>
+	    <input type="password" name="password">
 
-        <br><br>
+	    <br><br>
 
-        <button type="submit">ログイン</button>
+	    <button type="submit">
+	        ログイン
+	    </button>
 
-    </form>
-
+	</form>
 </body>
 
 </html>
